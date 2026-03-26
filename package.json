@@ -1,0 +1,30 @@
+{
+  "name": "arduino-esp32-project",
+  "version": "1.0.0",
+  "description": "A project for Arduino ESP32 with Wi-Fi connectivity.",
+  "main": "src/main.cpp",
+  "scripts": {
+    "build": "platformio run",
+    "upload": "platformio upload",
+    "monitor": "platformio monitor"
+  },
+  "dependencies": {
+    "ArduinoJson": "^6.18.0",
+    "WiFi": "^1.0.0"
+  },
+  "devDependencies": {
+    "platformio-ide": "^2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/arduino-esp32-project.git"
+  },
+  "keywords": [
+    "arduino",
+    "esp32",
+    "wifi",
+    "iot"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

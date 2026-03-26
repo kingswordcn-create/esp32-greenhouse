@@ -1,0 +1,18 @@
+{
+    "arduino.enable": true,
+    "arduino.path": "C:\\Users\\YourUsername\\Documents\\Arduino",
+    "arduino.additionalUrls": [],
+    "arduino.defaultBaudRate": 115200,
+    "arduino.useArduinoCli": true,
+    "C_Cpp.intelliSenseEngine": "Default",
+    "C_Cpp.errorSquiggles": "Enabled",
+    "C_Cpp.formatting": "Default",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/lib/**",
+        "${workspaceFolder}/include"
+    ],
+    "C_Cpp.default.defines": [
+        "ESP32"
+    ]
+}
